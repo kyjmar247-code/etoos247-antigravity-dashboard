@@ -1,0 +1,147 @@
+[
+  {
+    "metric": "학습관리",
+    "category": "학습 관리",
+    "latestPositiveRate": 0.9710047201618341,
+    "latestNegativeRate": 0.02899527983816588,
+    "observationPeriods": [
+      "2023 하반기",
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": 0.01148448028177418,
+    "topBranches": "강북 100.0% / 천안 100.0% / 평택 100.0% / 서울도봉 100.0% / 서울강서 100.0%",
+    "bottomBranches": "김포 91.7% / 수원영통 91.7% / 수원시청 94.1% / 마포 94.3% / 하남 95.3%",
+    "marketingFit": "높음",
+    "operationFit": "높음"
+  },
+  {
+    "metric": "생활관리",
+    "category": "생활 관리",
+    "latestPositiveRate": 0.9514824797843666,
+    "latestNegativeRate": 0.04851752021563342,
+    "observationPeriods": [
+      "2023 하반기",
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": 0.006954743652432538,
+    "topBranches": "강북 100.0% / 서울광진 100.0% / 평택 100.0% / 진주 100.0% / 광주남구 99.1%",
+    "bottomBranches": "서울도봉 81.8% / 서울강서 90.5% / 수원정자 91.2% / 마포 91.4% / 부산교대 93.2%",
+    "marketingFit": "높음",
+    "operationFit": "높음"
+  },
+  {
+    "metric": "입시관리",
+    "category": "입시 관리",
+    "latestPositiveRate": 0.9629130141604855,
+    "latestNegativeRate": 0.0370869858395145,
+    "observationPeriods": [
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": 0.01260875452559707,
+    "topBranches": "강북 100.0% / 서울광진 100.0% / 인천송도 100.0% / 진주 100.0% / 광주동구 99.1%",
+    "bottomBranches": "마포 82.9% / 평택 88.9% / 김포 91.7% / 수원시청 94.1% / 하남 94.1%",
+    "marketingFit": "높음",
+    "operationFit": "높음"
+  },
+  {
+    "metric": "상담/소통",
+    "category": "상담/소통",
+    "latestPositiveRate": 0.9777478084962913,
+    "latestNegativeRate": 0.0222521915037087,
+    "observationPeriods": [
+      "2023 상반기",
+      "2023 하반기",
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": 0.004103805440523467,
+    "topBranches": "강북 100.0% / 마포 100.0% / 천안 100.0% / 평택 100.0% / 서울강서 100.0%",
+    "bottomBranches": "김포 91.7% / 하남 92.9% / 수원시청 94.1% / 서울도봉 95.5% / 수원영통 97.2%",
+    "marketingFit": "높음",
+    "operationFit": "높음"
+  },
+  {
+    "metric": "입학상담 일치",
+    "category": "상담/소통",
+    "latestPositiveRate": 0.9809134287661895,
+    "latestNegativeRate": 0.0190865712338105,
+    "observationPeriods": [
+      "2023 상반기",
+      "2023 하반기",
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": 0.004904704665862347,
+    "topBranches": "광주동구 100.0% / 광주남구 100.0% / 마포 100.0% / 서울도봉 100.0% / 서울강서 100.0%",
+    "bottomBranches": "강북 92.3% / 진주 92.3% / 서울성동 94.3% / 김포 95.5% / 수원시청 95.6%",
+    "marketingFit": "높음",
+    "operationFit": "높음"
+  },
+  {
+    "metric": "시설/환경",
+    "category": "시설/환경",
+    "latestPositiveRate": 0.9352861035422343,
+    "latestNegativeRate": 0.06471389645776567,
+    "observationPeriods": [
+      "2023 상반기",
+      "2023 하반기",
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": -0.0003736565450067619,
+    "topBranches": "강북 100.0% / 평택 100.0% / 광주남구 99.1% / 마포 97.0% / 서울광진 96.6%",
+    "bottomBranches": "김포 63.6% / 서울도봉 86.4% / 서울성북 86.4% / 수원정자 89.2% / 진주 92.3%",
+    "marketingFit": "중간",
+    "operationFit": "높음"
+  },
+  {
+    "metric": "전반 만족도",
+    "category": "전반 만족도",
+    "latestPositiveRate": 0.9761417859577369,
+    "latestNegativeRate": 0.02385821404226312,
+    "observationPeriods": [
+      "2023 상반기",
+      "2023 하반기",
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": 0.0001330618574097997,
+    "topBranches": "강북 100.0% / 광주남구 100.0% / 평택 100.0% / 서울성동 100.0% / 서울강서 100.0%",
+    "bottomBranches": "김포 86.4% / 서울도봉 90.9% / 진주 92.3% / 마포 93.9% / 수원영통 94.4%",
+    "marketingFit": "높음",
+    "operationFit": "중간"
+  },
+  {
+    "metric": "학습진단검사",
+    "category": "학습 관리",
+    "latestPositiveRate": 0.5160256410256411,
+    "latestNegativeRate": 0.02564102564102564,
+    "observationPeriods": [
+      "2024 상반기",
+      "2024 하반기",
+      "2025 상반기",
+      "2025 하반기"
+    ],
+    "totalChange": -0.4109614199725105,
+    "topBranches": "김포 100.0% / 강북 83.3% / 광주동구 76.4% / 천안 72.7% / 광주남구 68.7%",
+    "bottomBranches": "서울강서 21.4% / 진주 27.3% / 수원시청 33.3% / 하남 36.8% / 수원정자 40.5%",
+    "marketingFit": "조건부",
+    "operationFit": "중간"
+  }
+]

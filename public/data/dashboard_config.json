@@ -1,0 +1,98 @@
+{
+  "title": "이투스247학원 2023~2025 재원생 만족도 대시보드",
+  "sourceWorkbook": "이투스247_2023-2025_만족도_지점별_분석리포트.xlsx",
+  "generatedAt": "2026-06-05 02:11:18",
+  "latestPeriod": "2025 하반기",
+  "periodOrder": [
+    "2023 상반기",
+    "2023 하반기",
+    "2024 상반기",
+    "2024 하반기",
+    "2025 상반기",
+    "2025 하반기"
+  ],
+  "analysisBasis": "응시자별 상세 응답 중 원생상태=재원, 본사 제외 / 광주동구(남·여)는 광주동구로 통합 / 만족도는 긍정률 기준",
+  "branchCount": 68,
+  "normalBranchCount": 16,
+  "cautionBranchCount": 52,
+  "typeDistribution": {
+    "표본 주의형": 44,
+    "고만족 안정형": 14,
+    "개선 성장형": 4,
+    "편차 관리형": 3,
+    "리스크 관리형": 3
+  },
+  "latestOverallMetrics": {
+    "상담/소통": {
+      "positiveRate": 0.9777478084962913,
+      "negativeRate": 0.0222521915037087,
+      "responses": 1484
+    },
+    "생활관리": {
+      "positiveRate": 0.9514824797843666,
+      "negativeRate": 0.04851752021563342,
+      "responses": 1484
+    },
+    "시설/환경": {
+      "positiveRate": 0.9352861035422343,
+      "negativeRate": 0.06471389645776567,
+      "responses": 1468
+    },
+    "입시관리": {
+      "positiveRate": 0.9629130141604855,
+      "negativeRate": 0.0370869858395145,
+      "responses": 1483
+    },
+    "입학상담 일치": {
+      "positiveRate": 0.9809134287661895,
+      "negativeRate": 0.0190865712338105,
+      "responses": 1467
+    },
+    "전반 만족도": {
+      "positiveRate": 0.9761417859577369,
+      "negativeRate": 0.02385821404226312,
+      "responses": 1467
+    },
+    "학습관리": {
+      "positiveRate": 0.9710047201618341,
+      "negativeRate": 0.02899527983816588,
+      "responses": 1483
+    },
+    "학습진단검사": {
+      "positiveRate": 0.5160256410256411,
+      "negativeRate": 0.02564102564102564,
+      "responses": 1484
+    }
+  },
+  "coreIndicators": [
+    "전반 만족도",
+    "학습관리",
+    "생활관리",
+    "상담/소통",
+    "시설/환경",
+    "입시관리",
+    "입학상담 일치"
+  ],
+  "choiceTypes": [
+    "보강필요요소",
+    "상담_세부강점",
+    "생활관리_세부강점",
+    "선택이유",
+    "인지경로",
+    "입시관리_세부강점",
+    "정보획득채널",
+    "최만족요소",
+    "학습관리_세부강점",
+    "홈페이지콘텐츠"
+  ],
+  "dataFiles": {
+    "branch_summary.json": "지점별 응답 수, 최근 전반 만족률, 유형, 강점/약점, 추천전략 요약",
+    "branch_kpi.json": "시점×지점×지표 단위 긍정률/부정률/전체 대비 차이",
+    "overall_trend.json": "시점×지표 단위 전체 긍정률/부정률 흐름",
+    "marketing_points.json": "지점별 마케팅 소구점 TOP3와 메시지 예시",
+    "improvement_tasks.json": "지점별 보완점 TOP3와 개선 액션",
+    "choice_overall.json": "선택 이유/인지 경로/만족 요소 등 전체 선택형 문항 분포",
+    "choice_branch.json": "선택형 문항의 지점별 분포",
+    "question_analysis.json": "주요 문항별 전체/상하위 지점/마케팅·운영 적합도"
+  }
+}
